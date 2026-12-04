@@ -76,6 +76,6 @@ Details: [docs/MISSION_FORMAT.md](docs/MISSION_FORMAT.md) · Units: [docs/UNITS.
 
 ## Prepper / runtime (not for content authors)
 
-- Project: `SR4BattleDesigner/mods/code` + `tools/install.ps1`
+- Project: `mods/code` + `tools/install.ps1`
 - Patches retail `data.win` once; copies this `Mods/` tree into AppData
 - Main menu **MOD DEMO** / **F11** launches the folder named in `play.cfg`

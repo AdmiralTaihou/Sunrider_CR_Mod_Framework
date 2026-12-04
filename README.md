@@ -20,8 +20,6 @@ Provided **as is**, with no warranty of any kind. Use at your own risk. The auth
 
 You still need the Steam game plus **UndertaleModCli** in `tools\UTMT_CLI\` (link is in `START_HERE.txt`). We do not bundle the game or that CLI.
 
-Maintainers: build the zip with `tools\pack_release.ps1`, then attach it when you publish a GitHub Release.
-
 ## What this is
 
 | Layer | What |

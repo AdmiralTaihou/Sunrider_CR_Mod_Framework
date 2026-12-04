@@ -23,7 +23,7 @@ tools/retail_export/
 backup.win
 data.win
 
-# Packaged releases (upload the zip to GitHub Releases; do not commit binaries)
+# Packaged release output
 dist/
 
 # OS / editor

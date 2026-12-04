@@ -47,8 +47,7 @@ $include = @(
     "tools\install.ps1",
     "tools\install_notes.md",
     "tools\ApplySR4BattleDesigner.csx",
-    "tools\README.md",
-    "tools\pack_release.ps1"
+    "tools\README.md"
 )
 
 foreach ($rel in $include) {
@@ -88,6 +87,3 @@ Compress-Archive -Path $Stage -DestinationPath $ZipPath -CompressionLevel Optima
 Write-Host ""
 Write-Host "Release zip ready:"
 Write-Host "  $ZipPath"
-Write-Host ""
-Write-Host "GitHub: Releases → Draft a new release → upload this zip as the binary asset."
-Write-Host "Tag suggestion: v$Version  (if Version looks like a git hash, pick v0.1.0 manually)"
