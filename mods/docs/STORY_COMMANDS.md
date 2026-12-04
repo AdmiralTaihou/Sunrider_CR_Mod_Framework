@@ -58,7 +58,7 @@ cha ava_armup_neutral
 ava hid cleared everyone - cha brought Ava back.
 ```
 
-Discover pose keys on your install: [ASSETS.md](ASSETS.md).
+Full pose key list: [SPRITES.md](SPRITES.md).
 
 ### Backgrounds & music
 

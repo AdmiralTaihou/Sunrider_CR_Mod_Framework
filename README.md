@@ -8,6 +8,10 @@ See [NOTICE](NOTICE) · License: [MIT](LICENSE)
 
 This project has been completely vibecoded, that is that and this is this.
 
+## Disclaimer
+
+Provided **as is**, with no warranty of any kind. Use at your own risk. The authors are not liable for lost saves, broken installs, bans, data loss, or any other damage from using this software. Patching `data.win` can break your game; keep Steam verify / `backup.win` in mind.
+
 ## Just want the download? (no Git)
 
 1. Open this repo on GitHub → **Releases** (right side).

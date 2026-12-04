@@ -59,7 +59,7 @@ mod goto story/11_howto_call_battle.txt
 1. **`tag name`** — **tag** = label for jumps (`jum`).
 2. **`dbg spr_bg_…`** — **dbg** = **d**isplay **b**ack**g**round (vanilla `spr_bg_…` names — [ASSETS.md](ASSETS.md)).
 3. **`mus mus_…`** — **mus** = **mus**ic BGM (vanilla `mus_…` names — [ASSETS.md](ASSETS.md)).
-4. **`cha key`** — **cha** = show **cha**racter pose (vanilla pose keys — [ASSETS.md](ASSETS.md)).
+4. **`cha key`** — **cha** = show **cha**racter pose ([SPRITES.md](SPRITES.md)).
 5. **`ava Text`** — speaker code + dialogue ([SPEAKERS.md](SPEAKERS.md)).
 6. **`stop`** — close the message box before any `mod …` line.
 
@@ -92,7 +92,7 @@ Same idea after **`dbg`** (display background): a background cut also dismisses 
 
 Live demo of the trap + fix: [`story/10_howto_vn_basics.txt`](../ExamplePirate/story/10_howto_vn_basics.txt).
 
-Safe pose starters: `ava_armup_neutral`, `ava_armup_shout`, `asa_armup_talk`, `shi_neu` — more on your install ([ASSETS.md](ASSETS.md)).
+Safe pose starters: `ava_armup_neutral`, `ava_armup_shout`, `asa_armup_talk`, `shi_neu` — full list [SPRITES.md](SPRITES.md).
 
 ---
 

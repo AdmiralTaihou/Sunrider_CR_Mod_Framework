@@ -2,7 +2,7 @@
 
 **New mod:** [STARTING.md](STARTING.md) (copy `_Template`, set `play.cfg`).  
 Pack layout: [../MODDING.md](../MODDING.md).  
-Vanilla assets: [ASSETS.md](ASSETS.md) (no redistributed game dumps).
+Vanilla assets: [ASSETS.md](ASSETS.md) · Speakers: [SPEAKERS.md](SPEAKERS.md) · Sprites: [SPRITES.md](SPRITES.md).
 
 ## Quick links
 
@@ -13,8 +13,9 @@ Vanilla assets: [ASSETS.md](ASSETS.md) (no redistributed game dumps).
 | [COMMAND_GLOSSARY.md](COMMAND_GLOSSARY.md) | What `dbg` / `mus` / `cha` / `hid` / `mod …` stand for |
 | [DESIGNING_BATTLES.md](DESIGNING_BATTLES.md) | In-game designer + export / story wiring |
 | [STORY_COMMANDS.md](STORY_COMMANDS.md) | VN dialect + `mod battle` / `goto` / `end` |
-| [SPEAKERS.md](SPEAKERS.md) | Sample dialogue prefixes |
-| [ASSETS.md](ASSETS.md) | How to discover vanilla asset names locally |
+| [SPEAKERS.md](SPEAKERS.md) | All dialogue speaker codes + nameplates |
+| [SPRITES.md](SPRITES.md) | All `cha` / `por` pose keys by costume |
+| [ASSETS.md](ASSETS.md) | How to discover other vanilla names locally |
 | [UNITS.md](UNITS.md) | Placeable ships for editor & missions |
 | [MISSION_FORMAT.md](MISSION_FORMAT.md) | `.mission` field reference |
 

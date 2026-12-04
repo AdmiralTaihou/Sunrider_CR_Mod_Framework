@@ -12,7 +12,7 @@ Read this before the tables in [STORY_COMMANDS.md](STORY_COMMANDS.md) or the tou
 | `dcg` | **D**isplay **CG** | Shows a full-screen CG (`dcg spr_cg…`), or `dcg hide`. |
 | `mus` | **Mus**ic | Plays looping BGM (`mus mus_suigeneris`), or `mus stop` to stop it. |
 | `sou` | **Sou**nd effect | Plays a one-shot SFX asset (`sou sou_beep2`). |
-| `cha` | **Cha**racter (full body) | Spawns/shows a character pose (`cha ava_armup_neutral`). See [ASSETS.md](ASSETS.md). |
+| `cha` | **Cha**racter (full body) | Spawns/shows a character pose (`cha ava_armup_neutral`). See [SPRITES.md](SPRITES.md). |
 | `por` | **Por**trait | Same sprite system, portrait framing (`por ava_armup_neutral`). |
 | `hid` | **Hid**e character(s) | Intended to hide someone (`hid asa`). **Stock behaviour:** runs a dismiss on **all** `obj_sprite` actors — Ava disappears too. Re-`cha` anyone you still want. |
 | `tag` | **Tag** / label | Marks a jump target (`tag ambush_brief`). |

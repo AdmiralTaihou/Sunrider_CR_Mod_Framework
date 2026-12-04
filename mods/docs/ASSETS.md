@@ -14,7 +14,8 @@ Use UndertaleModTool / UndertaleModCli against **your** `data.win` (never share 
 | Character poses for `cha` / `por` | Sprite / pose keys the VN uses (often from init data) |
 | Music for `mus` / mission BGM | Sounds named like `mus_…` |
 | Units for `.mission` | Objects that parent `obj_unit` (see curated list in [UNITS.md](UNITS.md)) |
-| Speakers | 3-letter dialogue prefixes (see [SPEAKERS.md](SPEAKERS.md)) |
+| Speakers | Full list: [SPEAKERS.md](SPEAKERS.md) |
+| Character poses | Full `cha` / `por` keys: [SPRITES.md](SPRITES.md) |
 
 ExamplePirate and `_Template` only use a small set of well-known names (`spr_bg_maraybridge`, `mus_suigeneris`, `cha ava_…`, `obj_maray`, …).
 

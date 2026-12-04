@@ -3,6 +3,8 @@ Sunrider CR Mod Framework — quick install (no Git needed)
 
 This is NOT the game. You need Sunrider 4: The Captain's Return on Steam.
 Unofficial fan tool. Not affiliated with Love in Space / Sekai Project.
+Provided AS IS, no warranty. Authors not liable for broken installs, lost saves,
+or other damage. Patching data.win can break your game — a backup.win is created.
 
 1) Close Sunrider 4 completely.
 
