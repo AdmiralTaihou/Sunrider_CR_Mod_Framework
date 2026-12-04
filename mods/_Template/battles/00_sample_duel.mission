@@ -1,0 +1,13 @@
+# Optional starter fight. Wire it from story with:
+#   stop
+#   mod battle battles/00_sample_duel.mission
+#   mod goto story/01_after.txt
+version=1
+name=Sample Duel
+enemy_faction=pirate
+faction_count=2
+music_player=mus_suigeneris
+music_enemy=mus_goreandsand
+background=
+unit=obj_maray,1200,800,0
+unit=obj_pirategrunt,2400,900,180

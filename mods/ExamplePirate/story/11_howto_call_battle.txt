@@ -1,0 +1,12 @@
+tag howto_call_battle
+dbg spr_bg_maraybridge
+mus mus_chase
+cha ava_armup_neutral
+ava Lesson two: calling a battle from story.
+ava After stop, the next lines are host commands, not spoken dialogue.
+ava You will get Battlestations first - Research, Quick Save, Options, then Proceed.
+cha ava_armup_shout
+ava This duel is just Maray versus one pirate grunt. Win it, then we continue the tour.
+stop
+mod battle battles/10_howto_duel.mission
+mod goto story/12_howto_after_duel.txt

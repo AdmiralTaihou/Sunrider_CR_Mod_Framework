@@ -1,0 +1,14 @@
+tag ambush_brief
+dbg spr_bg_maraybridge
+mus mus_suigeneris
+cha ava_armup_neutral
+ava Captain, long-range sensors just lit up.
+ava A pirate flotilla is burning hard toward our vector.
+cha asa_armup_talk
+asa Maray and Highroller are ready. Give the word.
+cha ava_armup_shout
+ava If we hesitate, they will be inside weapons range before we can jump.
+ava All hands - battlestations. Clear the grid.
+stop
+mod battle battles/20_pirate_skirmish.mission
+mod goto story/21_after_fight.txt

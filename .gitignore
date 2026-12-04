@@ -1,0 +1,40 @@
+# Third-party UndertaleModTool CLI (download separately — see tools/README.md)
+tools/UTMT_CLI/
+tools/UndertaleModCli/
+tools/UndertaleModTool/
+tools/UTMT_CLI.zip
+tools/*.zip
+
+# Local research / dumps (never commit game extracts)
+tools/_*
+tools/*_out.txt
+tools/*_now.txt
+tools/mainmenu_step_*.txt
+tools/draw0_*.txt
+tools/retail_export/
+**/*_raw.txt
+**/*_raw.md
+**/_stock_*
+
+# Game files if ever copied here by mistake
+*.win
+*.ogg
+*.wav
+backup.win
+data.win
+
+# Packaged releases (upload the zip to GitHub Releases; do not commit binaries)
+dist/
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+.vs/
+.vscode/
+.idea/
+
+# Local secrets / machine paths
+.env
+*.user

@@ -1,0 +1,13 @@
+# example.mission - sample skirmish for SR4 Battle Designer
+version=1
+name=Pirate Skirmish
+enemy_faction=pirate
+faction_count=2
+music_player=mus_suigeneris
+music_enemy=mus_goreandsand
+background=
+unit=obj_maray,1200,800,0
+unit=obj_highroller,1400,900,0
+unit=obj_pirategrunt,2400,850,180
+unit=obj_pirate_cruiser,2800,700,200
+unit=obj_pirategrunt,2600,1100,200

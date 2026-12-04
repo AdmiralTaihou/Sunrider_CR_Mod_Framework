@@ -1,0 +1,11 @@
+tag hub
+dbg spr_bg_maraybridge
+mus mus_suigeneris
+cha ava_armup_neutral
+ava Welcome to the ExamplePirate tutorial mod.
+ava We will walk through VN basics, a tiny duel, then a larger pirate ambush.
+ava Click to advance lines. Esc aborts back to the main menu.
+cha ava_armup_smile
+ava Ready when you are, Captain.
+stop
+mod goto story/10_howto_vn_basics.txt

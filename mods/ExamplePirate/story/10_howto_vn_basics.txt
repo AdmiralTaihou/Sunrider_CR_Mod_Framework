@@ -1,0 +1,27 @@
+tag howto_vn_basics
+dbg spr_bg_maraybridge
+mus mus_suigeneris
+cha ava_armup_neutral
+ava Lesson one: backgrounds, music, and character poses.
+ava dbg means display background - we are on spr_bg_maraybridge.
+ava mus means music - mus_suigeneris is playing.
+cha asa_armup_talk
+asa cha means show character - I appeared with asa_armup_talk while Ava stayed.
+cha ava_armup_shout
+ava Another cha line changes my pose - shout now.
+hid asa
+cha ava_armup_neutral
+ava Important: stock hid clears EVERY on-screen character, not only Asaga.
+ava So after hid asa I had to cha Ava again to bring her back.
+mus mus_goreandsand
+ava mus with a new track swaps the BGM - goreandsand for tension.
+mus stop
+ava mus stop ends the music.
+dbg spr_bg_cargohangar
+ava dbg with a new sprite cuts the background - hangar.
+dbg spr_bg_maraybridge
+cha ava_armup_neutral
+ava dbg also dismisses sprites in stock code - cha again after a background cut if you need them.
+ava Always stop before a mod host command.
+stop
+mod goto story/11_howto_call_battle.txt

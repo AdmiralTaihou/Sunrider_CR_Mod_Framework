@@ -1,0 +1,18 @@
+Sunrider CR Mod Framework
+Copyright (c) 2026 AdmiralTaihou
+Licensed under the MIT License (see LICENSE).
+
+This project is an unofficial community tool. It is not affiliated with,
+endorsed by, or connected to Love in Space, Sekai Project, or the creators
+of Sunrider.
+
+Sunrider 4: The Captain's Return and all related names, characters, artwork,
+audio, and game data remain the property of their respective owners.
+
+This repository does NOT include:
+  - game binaries (data.win, audio, sprites, etc.)
+  - decompiled Sunrider scripts
+  - UndertaleModTool / UndertaleModCli binaries (third-party; see tools/README.md)
+
+You must own a legitimate copy of Sunrider 4 to use the installer.
+The installer patches your local retail install in place and backs up data.win.

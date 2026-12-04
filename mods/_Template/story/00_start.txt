@@ -1,0 +1,9 @@
+tag start
+dbg spr_bg_maraybridge
+mus mus_suigeneris
+cha ava_armup_neutral
+ava This is your mod's first scene. Replace this dialogue.
+ava Edit mod.info name= and entry=. Add more story/*.txt and battles/*.mission as you grow.
+ava Put stop before any mod host command. When you are done testing, mod end returns to the menu.
+stop
+mod end

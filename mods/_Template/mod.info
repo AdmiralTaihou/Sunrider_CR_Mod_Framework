@@ -1,0 +1,7 @@
+# Copy this whole folder, then rename the copy to your mod id
+# (letters/numbers only — that folder name is what play.cfg uses).
+# Edit the fields below; keep entry= pointing at your first story file.
+name=My Mod Title
+author=Your Name
+version=1
+entry=story/00_start.txt

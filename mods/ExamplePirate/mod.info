@@ -1,0 +1,4 @@
+name=Example Pirate Ambush
+author=SR4BattleDesigner
+version=2
+entry=story/00_hub.txt

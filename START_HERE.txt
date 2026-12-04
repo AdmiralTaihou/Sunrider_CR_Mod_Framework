@@ -1,0 +1,39 @@
+Sunrider CR Mod Framework — quick install (no Git needed)
+=========================================================
+
+This is NOT the game. You need Sunrider 4: The Captain's Return on Steam.
+Unofficial fan tool. Not affiliated with Love in Space / Sekai Project.
+
+1) Close Sunrider 4 completely.
+
+2) Get UndertaleModCli (third-party tool; we do not bundle it):
+   - Open: https://github.com/UnderminersTeam/UndertaleModTool/releases
+   - Download a recent Windows release / CLI build.
+   - Unzip so this file exists:
+       tools\UTMT_CLI\UndertaleModCli.exe
+     (create the UTMT_CLI folder if needed)
+
+3) If your game is NOT here, edit tools\install.ps1 and change $GameDir:
+       D:\SteamLibrary\steamapps\common\Sunrider 4 The Captain's Return
+
+4) Double-click:  INSTALL.bat
+   (That is the normal install. You do not need to type any PowerShell commands.)
+
+5) Start Sunrider 4 from Steam.
+   Version text should be yellow:  V 1.2.0.6 +BD
+
+6) On the main menu:
+   - Yellow box / F10  = Battle Designer
+   - Aqua box / F11    = sample mod (ExamplePirate)
+
+Make your own mod: copy mods\_Template, rename the folder, edit files,
+set mods\play.cfg to mod=YourFolderName, run INSTALL.bat again (or copy
+into AppData Mods). Details: mods\docs\STARTING.md
+
+Uninstall patch: double-click INSTALL.bat will not remove the patch by itself.
+  From a terminal in the tools folder:
+    powershell -File .\install.ps1 -RestoreBackup
+  If Windows refuses to run the script, use INSTALL.bat after editing install.ps1
+  temporarily is awkward — instead open PowerShell in tools\ and run:
+    Unblock-File .\install.ps1
+    powershell -File .\install.ps1 -RestoreBackup

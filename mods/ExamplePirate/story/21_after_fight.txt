@@ -1,0 +1,14 @@
+tag after_fight
+dbg spr_bg_cargohangar
+mus mus_akaifuusen
+cha ava_armup_smile
+ava Contacts down. Nice shooting.
+ava Dump the salvage logs and get damage control on the outer plating.
+cha asa_armup_talk
+asa Highroller is green across the board.
+cha ava_armscrossed_talk
+ava When you are ready, we can plot the next jump.
+ava For now... catch your breath, Captain.
+ava That ends the ExamplePirate tour - open Mods/docs/HOWTO.md while you author your own mod.
+stop
+mod end

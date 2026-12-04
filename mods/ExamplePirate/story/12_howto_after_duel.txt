@@ -1,0 +1,10 @@
+tag howto_after_duel
+dbg spr_bg_cargohangar
+mus mus_akaifuusen
+cha ava_armup_smile
+ava Good. After victory tally, the runtime loaded this file from mod goto.
+ava Next is a longer brief and a multi-ship skirmish - the original ambush demo.
+cha ava_armscrossed_talk
+ava Same pattern: stop, mod battle, mod goto.
+stop
+mod goto story/20_ambush_brief.txt
