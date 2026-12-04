@@ -40,6 +40,7 @@ $include = @(
     "LICENSE",
     "NOTICE",
     "README.md",
+    "RELEASE_NOTES.md",
     "START_HERE.txt",
     "INSTALL.bat",
     "mods",
