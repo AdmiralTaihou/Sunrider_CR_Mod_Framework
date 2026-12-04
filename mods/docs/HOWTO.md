@@ -57,8 +57,8 @@ mod goto story/11_howto_call_battle.txt
 ### Step by step
 
 1. **`tag name`** — **tag** = label for jumps (`jum`).
-2. **`dbg spr_bg_…`** — **dbg** = **d**isplay **b**ack**g**round (vanilla `spr_bg_…` names — [ASSETS.md](ASSETS.md)).
-3. **`mus mus_…`** — **mus** = **mus**ic BGM (vanilla `mus_…` names — [ASSETS.md](ASSETS.md)).
+2. **`dbg spr_bg_…`** — **dbg** = **d**isplay **b**ack**g**round ([BACKGROUNDS.md](BACKGROUNDS.md)).
+3. **`mus mus_…`** — **mus** = **mus**ic BGM ([MUSIC.md](MUSIC.md)).
 4. **`cha key`** — **cha** = show **cha**racter pose ([SPRITES.md](SPRITES.md)).
 5. **`ava Text`** — speaker code + dialogue ([SPEAKERS.md](SPEAKERS.md)).
 6. **`stop`** — close the message box before any `mod …` line.
@@ -112,7 +112,7 @@ ava Silence.
 - **`mus <asset>`** — play that track (looping).
 - **`mus stop`** — stop BGM.
 
-Discover tracks on your install: [ASSETS.md](ASSETS.md).  
+Full track list: [MUSIC.md](MUSIC.md).  
 Battle BGM uses mission fields `music_player` / `music_enemy` instead ([MISSION_FORMAT.md](MISSION_FORMAT.md)).
 
 ---
@@ -129,8 +129,8 @@ cha ava_armup_neutral
 ava Hangar cut - cha again because dbg cleared sprites.
 ```
 
-Discover backgrounds / CGs on your install: [ASSETS.md](ASSETS.md).  
-**`dcg`** = **d**isplay **CG**.
+Backgrounds: [BACKGROUNDS.md](BACKGROUNDS.md).  
+**`dcg`** = **d**isplay **CG** — [CGS.md](CGS.md).
 
 ---
 

@@ -8,9 +8,9 @@ Read this before the tables in [STORY_COMMANDS.md](STORY_COMMANDS.md) or the tou
 
 | Code | Stands for (plain English) | What it does |
 |------|----------------------------|--------------|
-| `dbg` | **D**isplay **b**ack**g**round | Sets the full-screen VN background sprite (`dbg spr_bg_maraybridge`), or `dbg hide` to clear it. |
-| `dcg` | **D**isplay **CG** | Shows a full-screen CG (`dcg spr_cg…`), or `dcg hide`. |
-| `mus` | **Mus**ic | Plays looping BGM (`mus mus_suigeneris`), or `mus stop` to stop it. |
+| `dbg` | **D**isplay **b**ack**g**round | Sets the full-screen VN background sprite (`dbg spr_bg_maraybridge`), or `dbg hide` to clear it. Names: [BACKGROUNDS.md](BACKGROUNDS.md). |
+| `dcg` | **D**isplay **CG** | Shows a full-screen CG (`dcg spr_cg…`), or `dcg hide`. Names: [CGS.md](CGS.md). |
+| `mus` | **Mus**ic | Plays looping BGM (`mus mus_suigeneris`), or `mus stop` to stop it. Names: [MUSIC.md](MUSIC.md). |
 | `sou` | **Sou**nd effect | Plays a one-shot SFX asset (`sou sou_beep2`). |
 | `cha` | **Cha**racter (full body) | Spawns/shows a character pose (`cha ava_armup_neutral`). See [SPRITES.md](SPRITES.md). |
 | `por` | **Por**trait | Same sprite system, portrait framing (`por ava_armup_neutral`). |

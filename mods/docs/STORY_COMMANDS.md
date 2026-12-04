@@ -20,11 +20,11 @@ Always end a spoken beat with `stop` before a `mod …` host command.
 |--------|------------|---------|--------|
 | `tag ` | tag / label | `tag ambush_brief` | Jump target |
 | `jum ` | jump | `jum ambush_brief` | Jump to tag |
-| `dbg ` | **d**isplay **b**ack**g**round | `dbg spr_bg_maraybridge` | Set VN background (also dismisses sprites) |
+| `dbg ` | **d**isplay **b**ack**g**round | `dbg spr_bg_maraybridge` | Set VN background (also dismisses sprites); [BACKGROUNDS.md](BACKGROUNDS.md) |
 | `dbg hide` | | | Clear background |
-| `dcg ` | **d**isplay **CG** | `dcg spr_cg01a` | Show CG |
+| `dcg ` | **d**isplay **CG** | `dcg spr_cg_cera` | Show CG; [CGS.md](CGS.md) |
 | `dcg hide` | | | Hide CG |
-| `mus ` | **mus**ic | `mus mus_suigeneris` | Play looping BGM |
+| `mus ` | **mus**ic | `mus mus_suigeneris` | Play looping BGM; [MUSIC.md](MUSIC.md) |
 | `mus stop` | | | Stop BGM |
 | `sou ` | **sou**nd | `sou sou_beep2` | Play SFX |
 | `cha ` | **cha**racter | `cha ava_armup_neutral` | Show full character sprite |
@@ -62,7 +62,7 @@ Full pose key list: [SPRITES.md](SPRITES.md).
 
 ### Backgrounds & music
 
-- Backgrounds / music / CGs: [ASSETS.md](ASSETS.md)
+- Backgrounds / music / CGs: [BACKGROUNDS.md](BACKGROUNDS.md) · [MUSIC.md](MUSIC.md) · [CGS.md](CGS.md)
 
 ## Minimal story example
 

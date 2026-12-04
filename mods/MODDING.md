@@ -65,14 +65,14 @@ mod battle battles/00_sample.mission
 mod goto story/01_after.txt
 ```
 
-Details: [docs/STORY_COMMANDS.md](docs/STORY_COMMANDS.md) · Speakers: [docs/SPEAKERS.md](docs/SPEAKERS.md) · Assets: [docs/ASSETS.md](docs/ASSETS.md)  
+Details: [docs/STORY_COMMANDS.md](docs/STORY_COMMANDS.md) · Speakers: [docs/SPEAKERS.md](docs/SPEAKERS.md) · Names: [docs/ASSETS.md](docs/ASSETS.md)  
 Spell out short codes: [docs/COMMAND_GLOSSARY.md](docs/COMMAND_GLOSSARY.md) (**dbg** = display background, **mus** = music, **cha** = character, **hid** = hide).
 
 ### Battle files (`battles/*.mission`)
 
 Same format as the Battle Designer (units, music, background). Default win: all non-invincible enemies dead. Lose: Maray destroyed.
 
-Details: [docs/MISSION_FORMAT.md](docs/MISSION_FORMAT.md) · Units: [docs/UNITS.md](docs/UNITS.md) · Assets: [docs/ASSETS.md](docs/ASSETS.md)
+Details: [docs/MISSION_FORMAT.md](docs/MISSION_FORMAT.md) · Units: [docs/UNITS.md](docs/UNITS.md) · Music: [docs/MUSIC.md](docs/MUSIC.md)
 
 ## Prepper / runtime (not for content authors)
 

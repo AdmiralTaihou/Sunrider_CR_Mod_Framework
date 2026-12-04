@@ -2,7 +2,7 @@
 
 **New mod:** [STARTING.md](STARTING.md) (copy `_Template`, set `play.cfg`).  
 Pack layout: [../MODDING.md](../MODDING.md).  
-Vanilla assets: [ASSETS.md](ASSETS.md) · Speakers: [SPEAKERS.md](SPEAKERS.md) · Sprites: [SPRITES.md](SPRITES.md).
+Vanilla **names** (not media): [ASSETS.md](ASSETS.md) · [SPEAKERS.md](SPEAKERS.md) · [SPRITES.md](SPRITES.md) · [BACKGROUNDS.md](BACKGROUNDS.md) · [MUSIC.md](MUSIC.md) · [CGS.md](CGS.md).
 
 ## Quick links
 
@@ -15,7 +15,10 @@ Vanilla assets: [ASSETS.md](ASSETS.md) · Speakers: [SPEAKERS.md](SPEAKERS.md) �
 | [STORY_COMMANDS.md](STORY_COMMANDS.md) | VN dialect + `mod battle` / `goto` / `end` |
 | [SPEAKERS.md](SPEAKERS.md) | All dialogue speaker codes + nameplates |
 | [SPRITES.md](SPRITES.md) | All `cha` / `por` pose keys by costume |
-| [ASSETS.md](ASSETS.md) | How to discover other vanilla names locally |
+| [BACKGROUNDS.md](BACKGROUNDS.md) | All `dbg` background sprite names |
+| [CGS.md](CGS.md) | All `dcg` CG sprite names |
+| [MUSIC.md](MUSIC.md) | All `mus_` track names |
+| [ASSETS.md](ASSETS.md) | What we catalog vs what must stay on your install |
 | [UNITS.md](UNITS.md) | Placeable ships for editor & missions |
 | [MISSION_FORMAT.md](MISSION_FORMAT.md) | `.mission` field reference |
 

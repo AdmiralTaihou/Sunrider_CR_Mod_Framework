@@ -23,7 +23,7 @@ unit=obj_pirategrunt,2400,850,180
 | `name` | Display name |
 | `enemy_faction` | Faction string used by battle controller (e.g. `pirate`) |
 | `faction_count` | Usually `2` |
-| `music_player` | BGM asset while player turn / default (vanilla `mus_…` — [ASSETS.md](ASSETS.md)) |
+| `music_player` | BGM asset while player turn / default (vanilla `mus_…` — [MUSIC.md](MUSIC.md)) |
 | `music_enemy` | BGM asset for enemy phase (stock battles swap on turns) |
 | `background` | Optional gameplay background sprite name; empty = room default |
 | `unit` | `object,x,y,dir` — see [UNITS.md](UNITS.md) |

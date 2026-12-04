@@ -1,24 +1,22 @@
-# Using vanilla assets (no redistributed catalogs)
+# Using vanilla assets
 
-This framework does **not** ship Sunrider artwork, audio, or full asset name dumps.
+This framework does **not** ship Sunrider artwork, audio, or other game binaries.
 
-V1 mods reference **names that already exist in your installed game** (sprites, music, unit objects, speaker codes).
+V1 mods only **name** assets that already exist in your installed `data.win`. Short identifiers (`spr_bg_…`, `mus_…`, `obj_…`, speaker codes, pose keys) are how the stock VN / battle scripts look things up — documenting those names is the same class of reference as [SPEAKERS.md](SPEAKERS.md) and [SPRITES.md](SPRITES.md).
 
-## How to find names on your machine
+## Name catalogs (in this repo)
 
-Use UndertaleModTool / UndertaleModCli against **your** `data.win` (never share extracts of the game):
+| Need | Command / field | Catalog |
+|------|-----------------|---------|
+| Speakers | `ava Hello` | [SPEAKERS.md](SPEAKERS.md) |
+| Character poses | `cha` / `por` | [SPRITES.md](SPRITES.md) |
+| Scene backgrounds | `dbg` | [BACKGROUNDS.md](BACKGROUNDS.md) |
+| Full-screen CGs | `dcg` | [CGS.md](CGS.md) |
+| Music | `mus` · mission `music_player` / `music_enemy` | [MUSIC.md](MUSIC.md) |
+| Battle units | `.mission` `unit=` · designer palette | [UNITS.md](UNITS.md) |
 
-| Need | Where to look in UTMT |
-|------|------------------------|
-| Backgrounds for `dbg` | Sprites named like `spr_bg_…` |
-| Character poses for `cha` / `por` | Sprite / pose keys the VN uses (often from init data) |
-| Music for `mus` / mission BGM | Sounds named like `mus_…` |
-| Units for `.mission` | Objects that parent `obj_unit` (see curated list in [UNITS.md](UNITS.md)) |
-| Speakers | Full list: [SPEAKERS.md](SPEAKERS.md) |
-| Character poses | Full `cha` / `por` keys: [SPRITES.md](SPRITES.md) |
-
-ExamplePirate and `_Template` only use a small set of well-known names (`spr_bg_maraybridge`, `mus_suigeneris`, `cha ava_…`, `obj_maray`, …).
+ExamplePirate and `_Template` use a small well-known subset (`spr_bg_maraybridge`, `mus_suigeneris`, `cha ava_…`, `obj_maray`, …).
 
 ## Do not upload
 
-Game files, ripped PNGs/OGGs, or bulk dumps of every sprite/sound name from `data.win`.
+Game files (`data.win`, audiogroups), ripped PNGs/OGGs, texture sheets, or other extracted media. Names only.
